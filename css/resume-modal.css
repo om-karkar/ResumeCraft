@@ -1,0 +1,14 @@
+.resume-preview{position:relative;cursor:pointer}
+.view-tag{position:absolute;inset:auto 10px 10px auto;background:#111;color:#fff;font:700 11px 'DM Sans',sans-serif;padding:6px 10px;border-radius:8px;opacity:0;transform:translateY(6px);transition:.2s}
+.resume-preview:hover .view-tag{opacity:1;transform:none}
+.rv-modal{position:fixed;inset:0;z-index:100;background:rgba(15,20,35,.6);backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;padding:18px}
+.rv-modal[hidden]{display:none}
+.rv-box{width:min(900px,100%);height:min(94vh,1100px);background:#eef1f6;border-radius:20px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 30px 90px #0006;animation:rvPop .6s cubic-bezier(.18,.89,.32,1.28)}
+@keyframes rvPop{0%{opacity:0;transform:translateY(35px) scale(.6) rotate(-4deg)}65%{opacity:1;transform:translateY(-6px) scale(1.04)}100%{transform:none}}
+.rv-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;background:#fff;border-bottom:1px solid #e1e6ee;font:700 15px 'Plus Jakarta Sans',sans-serif}
+.rv-bar>div{display:flex;gap:8px;align-items:center}
+.rv-bar button,.rv-bar a{border:0;border-radius:9px;padding:9px 14px;font:700 13px 'DM Sans',sans-serif;cursor:pointer;text-decoration:none}
+.rv-dl{background:#111;color:#fff}.rv-edit{background:#e8f1fc;color:#1456a0}.rv-close{background:#eef2f7;color:#111}
+.rv-pages{flex:1;overflow:auto;padding:18px;display:flex;flex-direction:column;align-items:center;gap:16px}
+.rv-pages canvas{width:100%;max-width:794px;background:#fff;box-shadow:0 6px 24px #1b2e4822}
+.rv-load{margin:auto;color:#6b7686;font-size:14px}

@@ -1,0 +1,51 @@
+/* ===== MOBILE HEADER FIX (login + register) =====
+   Header becomes a normal block at the top of the page (no overlap with the card),
+   brand never gets cut, and only the Login/Register button is shown on small phones. */
+@media (max-width: 640px) {
+    .auth-page { padding-top: 14px !important; }
+    .auth-header {
+        position: relative !important;
+        top: auto !important; left: auto !important; right: auto !important;
+        width: 100%;
+        max-width: 480px;
+        margin: 0 auto 16px !important;
+        padding: 0 !important;
+        display: flex !important;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px !important;
+    }
+    .auth-header .glass-part {
+        flex: 0 0 auto !important;
+        width: auto !important;
+        max-width: none !important;
+        min-width: 0;
+        min-height: 56px !important;
+        padding: 8px 12px !important;
+        display: flex;
+        align-items: center;
+        border-radius: 15px !important;
+    }
+    .auth-header .brand { font-size: 19px !important; gap: 7px !important; }
+    .auth-header .brand img { width: 36px !important; height: 36px !important; }
+    .auth-header .header-switch { gap: 8px !important; font-size: 11px !important; }
+    .auth-header .header-switch a { padding: 9px 14px !important; font-size: 12px !important; min-width: 0 !important; }
+}
+@media (max-width: 480px) {
+    .auth-header .header-switch span { display: none !important; }
+    .auth-header .header-switch { padding: 6px !important; }
+}
+@media (max-width: 340px) {
+    .auth-header .brand { font-size: 16px !important; gap: 5px !important; }
+    .auth-header .brand img { width: 30px !important; height: 30px !important; }
+    .auth-header .glass-part { padding: 6px 8px !important; }
+}
+
+/* Brand (logo + name) always readable on phones: more solid background, no clipping */
+@media (max-width: 640px) {
+    .auth-header .brand.glass-part { background: rgba(255,255,255,.62) !important; }
+    .auth-header .brand { color: #17152b !important; }
+    .auth-header .brand span { display: inline !important; opacity: 1 !important; visibility: visible !important; }
+    .auth-header .brand img { display: block !important; border-radius: 50%; background: #fff; }
+}

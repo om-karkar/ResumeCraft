@@ -1,0 +1,2 @@
+<?php
+session_start();if(empty($_SESSION['email'])){header('Location: ../login.php');exit;}if($_SERVER['REQUEST_METHOD']!=='POST'){header('Location: ../dashboard.php');exit;}$conn=mysqli_connect('localhost','root','','resumecraft');if(!$conn)die('Database connection failed.');$id=(int)($_POST['id']??0);$s=mysqli_prepare($conn,'DELETE FROM resumes WHERE id=? AND user_email=?');mysqli_stmt_bind_param($s,'is',$id,$_SESSION['email']);mysqli_stmt_execute($s);header('Location: ../dashboard.php');exit;
